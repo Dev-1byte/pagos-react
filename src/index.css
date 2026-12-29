@@ -17,6 +17,6 @@
   .fondo {
     background:
       linear-gradient(rgba(248, 250, 252, 0.3), rgba(248, 250, 252, 0.3)),
-      url('/fondo.jpg') center / cover fixed;
+      url('/Public/fondo.jpg') center / cover fixed;
   }
 }
