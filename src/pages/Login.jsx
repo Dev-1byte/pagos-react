@@ -15,7 +15,7 @@ export default function Login({ onEntrar }) {
     }
   }
   return (
-    <form onSubmit={entrar} className="tarjeta mx-auto grid max-w-sm gap-3">
+    <form onSubmit={entrar} className="tarjeta mx-auto mt-16 grid max-w-sm gap-3 ">
       <h2 className="text-xl font-bold">Acceso de administrador</h2>
       <input name="clave" type="password" className="campo" placeholder="Clave" required />
       <button className="btn">Entrar</button>

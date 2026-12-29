@@ -16,7 +16,7 @@ function Paginas() {
     <div className=" flex min-h-screen flex-col fondo text-slate-900 ">
       <header className="bg-emerald-800 print:hidden sticky top-0">
         <nav className="mx-auto flex max-w-4xl flex-wrap items-center gap-2 p-3">
-          <strong className="mr-auto text-lg text-white border">⚽ FC-Indoamerica</strong>
+          <strong className="mr-auto text-lg text-white">⚽ FC-Indoamerica</strong>
           {!enPanel && <>
             <NavLink to="/" end className={estilo}>Registrar</NavLink>
             <NavLink to={sesion ? '/dashboard' : '/login'} className={estilo}>{sesion ? 'Dashboard' : 'Ingresar'}</NavLink>
